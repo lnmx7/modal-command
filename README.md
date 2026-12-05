@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/modal-command)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Slash Commands` `Modal` `Forms` `Bot` `Code`
+`Discord` `discord.js` `Slash Commands` `Modal` `Forms` `Bot` `Code`
 
 ## 🚀 Setup
 1. Put the code in a `feedback.js` file inside the `commands` folder
