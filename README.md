@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/modal-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Modal` `Forms` `Bot` `Code`
 
 ## 🚀 Setup
