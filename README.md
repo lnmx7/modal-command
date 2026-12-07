@@ -2,7 +2,7 @@
 
 > A /feedback slash command that opens a pop-up form with a subject field and a long message field, then receives the submission and replies. The base of any command that collects input from members.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/modal-command)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/modal-command)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `Modal` `Forms` `Bot` `Code`
@@ -33,6 +33,6 @@ See [`feedback.js`](feedback.js).
 أمر سلاش /feedback يفتح نافذة نموذج فيها حقل عنوان وحقل رسالة طويلة، ويستقبل الإرسال ويرد على صاحبه. أساس أي أمر استقبال بيانات من الأعضاء.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/modal-command/releases)
